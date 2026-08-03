@@ -4,19 +4,19 @@ const team = [
   {
     name: 'Lyra Nayak',
     role: 'Founder & CEO',
-    photo: '/team/lyra.webp',
+    photo: `${import.meta.env.BASE_URL}team/lyra.webp`,
     body: 'Guides the strategic vision and operational leadership of O&G, driving the Agentic AI TRiSM category and overseeing the centralized secure orchestration layer, firewall architectures and internal immunization systems.',
   },
   {
     name: 'Arpita Das',
     role: 'Co-founder',
-    photo: '/team/arpita.webp',
+    photo: `${import.meta.env.BASE_URL}team/arpita.webp`,
     body: 'Drives operational and technological execution: the practical deployment of the platform, and the engineering of the secure orchestration layer into complex enterprise infrastructures.',
   },
   {
     name: 'Priyanshi Pattnaik',
     role: 'Co-founder & Technical Lead',
-    photo: '/team/priyanshi.webp',
+    photo: `${import.meta.env.BASE_URL}team/priyanshi.webp`,
     body: 'Leads core engineering and architecture, translating security frameworks into robust code and building the proprietary algorithms behind the platform’s AI firewall and internal immune systems.',
   },
 ]

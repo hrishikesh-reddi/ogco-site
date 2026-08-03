@@ -38,7 +38,7 @@ export default function Problem() {
         </ul>
         <Reveal variant="media" className="bg-[#a8e0dc] overflow-hidden">
           <img
-            src="/art/agent-swarm.webp"
+            src={`${import.meta.env.BASE_URL}art/agent-swarm.webp`}
             alt="Isometric dithered illustration of a sprawling network of autonomous agent nodes linked to a central tower"
             className="pixel w-full h-full min-h-[340px] object-cover"
           />

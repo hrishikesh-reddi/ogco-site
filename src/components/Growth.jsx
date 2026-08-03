@@ -19,7 +19,7 @@ export default function Growth() {
 
       <Reveal variant="media" className="border-t border-gray-200 bg-[#1a56a8]">
         <img
-          src="/art/crt-dashboard.webp"
+          src={`${import.meta.env.BASE_URL}art/crt-dashboard.webp`}
           alt="Dithered illustration of a retro control console displaying a live monitoring chart"
           className="pixel w-full h-auto"
         />

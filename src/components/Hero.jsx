@@ -66,10 +66,13 @@ export default function Hero() {
             </div>
 
             {/* The shot */}
-            <div className="relative rounded-b-2xl overflow-hidden">
-              <img
-                src="/hero.jpg"
-                alt="O&G control tower monitoring autonomous agents"
+            <div className="relative rounded-b-2xl overflow-hidden bg-[#0d2b33]">
+              <video
+                src={`${import.meta.env.BASE_URL}hero.mp4`}
+                autoPlay
+                muted
+                loop
+                playsInline
                 className="w-full h-auto block"
               />
               {/* Faint scanlines so the low-res shot reads as a deliberate CRT view */}

@@ -45,7 +45,7 @@ export default function Platform() {
 
       <Reveal variant="media" className="border-t border-gray-200 bg-[#9fc0cc]">
         <img
-          src="/art/audit-trail.webp"
+          src={`${import.meta.env.BASE_URL}art/audit-trail.webp`}
           alt="Isometric dithered illustration of a shielded core exchanging audited traffic with connected terminals"
           className="pixel w-full h-auto"
         />

@@ -49,7 +49,7 @@ export default function Deploy() {
           className="bg-[#1348d8] border-t lg:border-t-0 lg:border-l border-gray-200 overflow-hidden"
         >
           <img
-            src="/art/server-immune.webp"
+            src={`${import.meta.env.BASE_URL}art/server-immune.webp`}
             alt="Isometric dithered illustration of server racks carrying monitored traffic"
             className="pixel w-full h-full min-h-[320px] object-cover"
           />
